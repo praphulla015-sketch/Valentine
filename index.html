@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💘</title>
+<style>
+body{
+background:#ffd6e7;
+font-family:Arial;
+text-align:center;
+padding-top:120px;
+}
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+display:inline-block;
+box-shadow:0 10px 25px rgba(0,0,0,0.18);
+}
+button{
+padding:12px 20px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+}
+.y{background:#ff3366;color:white;}
+.n{background:#ddd;}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>💘 Valentine Question 💘</h2>
+<p>Will you be my Valentine?</p>
+
+<button class="y" onclick="ok()">YES 💖</button>
+<button class="n" onmouseover="run(this)">No</button>
+
+<p id="t"></p>
+</div>
+
+<script>
+function ok(){
+document.getElementById("t").innerHTML="Answer locked in 😌💘";
+}
+function run(b){
+b.style.position="absolute";
+b.style.left=Math.random()*300+"px";
+b.style.top=Math.random()*400+"px";
+}
+</script>
+
+</body>
+</html>
